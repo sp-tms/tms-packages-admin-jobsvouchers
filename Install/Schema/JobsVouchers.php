@@ -1,6 +1,6 @@
 <?php
 
-namespace Apps\Tms\Packages\Jobs\Expenses\Install\Schema;
+namespace Apps\Tms\Packages\Jobs\Vouchers\Install\Schema;
 
 use Phalcon\Db\Column;
 use Phalcon\Db\Index;
@@ -19,6 +19,13 @@ class JobsVouchers
                         'notNull'       => true,
                         'autoIncrement' => true,
                         'primary'       => true,
+                    ]
+                ),
+                new Column(
+                    'lr_no',
+                    [
+                        'type'          => Column::TYPE_INTEGER,
+                        'notNull'       => true,
                     ]
                 ),
                 new Column(
@@ -106,7 +113,7 @@ class JobsVouchers
                     'column_UNIQUE',
                     [
                         'expense_id',
-                        'voucher_no'
+                        'lr_no'
                     ],
                     'UNIQUE'
                 )
@@ -125,7 +132,7 @@ class JobsVouchers
                 'column_INDEX',
                 [
                     'expense_id',
-                    'voucher_no'
+                    'lr_no'
                 ],
                 'INDEX'
             )

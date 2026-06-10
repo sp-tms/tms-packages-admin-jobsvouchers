@@ -8,7 +8,27 @@ class AppsTmsJobsVouchers extends BaseModel
 {
     public $id;
 
-    public $first_name;
+    public $lr_no;
 
-    public $last_name;
+    public $voucher_no;
+
+    public $expense_id;
+
+    public $expense_date;
+
+    public $mode_of_payment;
+
+    public $tx_id;
+
+    public $quantity;
+
+    public $quantity_uom_id;
+
+    public $rate;
+
+    public $rate_uom_id;
+
+    public $amount;
+
+    public $type;
 }
